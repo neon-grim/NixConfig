@@ -12,8 +12,6 @@ in
     jstest-gtk
     mangohud
     goverlay
-    gpu-screen-recorder-gtk
-    gpu-screen-recorder-ui
     protonplus
     teamspeak6-client
     ryubing
@@ -27,7 +25,8 @@ in
     gpu-screen-recorder =
     {
       enable = true;
-      package = pkgs.gpu-screen-recorder;
+      gtk.enable = true;
+      ui.enable = true;
     };
     gamemode =
     {

@@ -9,6 +9,7 @@
     spawn-at-startup "${lib.getExe' pkgs.networkmanagerapplet "nm-applet"} --indicator"
     spawn-at-startup "${lib.getExe pkgs.dunst}"
     spawn-at-startup "${lib.getExe pkgs.waybar}"
+    spawn-at-startup "gsr-ui"
     spawn-sh-at-startup "swaybgInit"
   '';
 }
