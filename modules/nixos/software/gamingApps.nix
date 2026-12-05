@@ -13,6 +13,7 @@ in
     mangohud
     goverlay
     gpu-screen-recorder-gtk
+    gpu-screen-recorder-ui
     protonplus
     teamspeak6-client
     ryubing
