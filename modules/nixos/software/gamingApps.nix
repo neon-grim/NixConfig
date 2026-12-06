@@ -25,7 +25,6 @@ in
     gpu-screen-recorder =
     {
       enable = true;
-      gtk.enable = true;
       ui.enable = true;
     };
     gamemode =
