@@ -96,6 +96,15 @@ in
       ${mainModShift}+P { screenshot; }
       ${mainModCtrl}+P  { screenshot-window; }
     '';
+    screenCaptureBinds =
+    ''
+      ${mainMod}+Z       { spawn "gsr-ui-cli" "toggle-show"; }
+      ${mainMod}+F1      { spawn "gsr-ui-cli" "toggle-replay"; }
+      ${mainMod}+F2      { spawn "gsr-ui-cli" "replay-save-1-min"; }
+      ${mainMod}+F3      { spawn "gsr-ui-cli" "replay-save-10-min"; }
+      ${mainMod}+F4      { spawn "gsr-ui-cli" "toggle-record"; }
+      ${mainModShift}+F4 { spawn "gsr-ui-cli" "toggle-pause"; }
+    '';
     mediaBinds =
     ''
       XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"; }
@@ -117,6 +126,7 @@ in
   monitorBinds+
   workspaceBinds+
   screenshotBinds+
+  screenCaptureBinds+
   mediaBinds+
   "}";
 }
