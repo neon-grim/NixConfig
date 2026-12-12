@@ -13,7 +13,7 @@ in
     mangohud
     goverlay
     protonplus
-    teamspeak6-client
+    #teamspeak6-client
     ryubing
     scanmem
     shadps4
